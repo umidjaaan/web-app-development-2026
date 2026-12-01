@@ -1,4 +1,4 @@
-# Амфора — лабораторная работа №4 (авторизация, Swagger, Redis)
+﻿# Амфора — лабораторная работа №4 (авторизация, Swagger, Redis)
 
 Курс «Разработка интернет-приложений», МГТУ им. Н. Э. Баумана, ИУ5.
 
@@ -228,8 +228,8 @@ docs/                                   ER-диаграмма, диаграмм�
   [internal/app/handler/handler.go](internal/app/handler/handler.go).
 
 Диаграмма классов (страницы React-приложения → интерфейсы API → домены веб-сервиса с их
-HTTP-методами): [docs/classes.png](docs/classes.png),
-исходник — [docs/classes.drawio](docs/classes.drawio).
+HTTP-методами): [docs/classes_backend.png](docs/classes_backend.png),
+исходник — [docs/classes_backend.drawio](docs/classes_backend.drawio).
 
 ---
 
@@ -251,3 +251,4 @@ HTTP-методами): [docs/classes.png](docs/classes.png),
    [docs/amphora_diagrams.drawio](docs/amphora_diagrams.drawio), каждая на своём листе.
 
 Ответы на контрольные вопросы — [docs/questions.md](docs/questions.md).
+
