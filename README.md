@@ -1,27 +1,29 @@
 # Разработка интернет-приложений (РИП), 2026
 
-Приложение «Амфора» — тема «История и культура: оценка торговых связей по статистике импортных находок».
+Приложение «Амфора» — тема «Оценка торговых связей по статистике импортных находок».
+Роли: **гость** (просмотр) и **историк** (102 пользователя: добавление, публикация, удаление своих категорий импорта, лайки).
 
-Каждая лабораторная работа лежит в своей ветке:
+## Бэкенд (этот репозиторий) — 4 ветки
 
-| Ветка | Лабораторная | Содержание |
+| Ветка | ЛР | Содержание |
 |---|---|---|
-| [`lab1`](../../tree/lab1) | ЛР1 | Go + Gin, шаблоны (MVT), MinIO, три страницы: лента, добавление, каталог |
-| [`lab2`](../../tree/lab2) | ЛР2 | PostgreSQL + GORM + Adminer, таблицы users / import_categories / likes, 3 GET + 3 POST, логическое удаление через SQL |
-| [`lab3`](../../tree/lab3) | ЛР3 | REST-веб-сервис на Go + Gin + GORM: JSON API, MinIO для изображений и видео, 10 основных методов, коллекция Postman |
-| [`lab4`](../../tree/lab4) | ЛР4 | Авторизация по JWT, чёрный список токенов в Redis, пароли bcrypt, Swagger (swaggo), гость — только чтение |
-| [`lab6`](../../tree/lab6) | ЛР6 | `operationId` в Swagger для кодогенерации клиента фронтенда, диаграмма прецедентов, обновлённые диаграммы |
+| [`ssr-templates`](../../tree/ssr-templates) | ЛР1 | Go + Gin, HTML-шаблоны, MinIO, страницы: лента, добавление, каталог |
+| [`postgres-gorm`](../../tree/postgres-gorm) | ЛР2 | PostgreSQL + GORM + Adminer, таблицы users / import_categories / likes, логическое удаление |
+| [`rest-api`](../../tree/rest-api) | ЛР3 | REST веб-сервис (JSON), MinIO для изображений и видео, коллекция Postman |
+| [`jwt-auth-swagger`](../../tree/jwt-auth-swagger) | ЛР4 | JWT + чёрный список в Redis, bcrypt, Swagger с `operationId` для кодогенерации, диаграммы |
 
-Переключиться на ветку: `git checkout lab6`.
+Переключиться: `git checkout jwt-auth-swagger`.
 
-ЛР5 выполняется только во фронтенде, поэтому ветки `lab5` здесь нет.
+## Фронтенд — отдельный репозиторий
 
-## Фронтенд
+[amphora-frontend](https://github.com/umidjaaan/amphora-frontend) (React + TypeScript):
 
-SPA на React + TypeScript — репозиторий
-[amphora-frontend](https://github.com/umidjaaan/amphora-frontend):
-
-| Ветка | Лабораторная | Содержание |
+| Ветка | ЛР | Содержание |
 |---|---|---|
-| [`lab5`](https://github.com/umidjaaan/amphora-frontend/tree/lab5) | ЛР5 | лента и плитка для гостя, React-Bootstrap, mock-данные, изображение и видео по умолчанию |
-| [`lab6`](https://github.com/umidjaaan/amphora-frontend/tree/lab6) | ЛР6 | Redux Toolkit, redux-thunk, кодогенерация API из Swagger (axios), вход/выход, добавление, удаление, лайки |
+| [`guest-spa-mock`](https://github.com/umidjaaan/amphora-frontend/tree/guest-spa-mock) | ЛР5 | лента и плитка для гостя, React-Bootstrap, mock-данные |
+| [`redux-auth-codegen`](https://github.com/umidjaaan/amphora-frontend/tree/redux-auth-codegen) | ЛР6 | Redux Toolkit, thunk, кодогенерация API (axios), вход/выход, добавление и публикация, лайки |
+
+## Диаграммы (`docs/`, ветка `jwt-auth-swagger`)
+
+Все в одном файле [docs/amphora_diagrams.drawio](docs/amphora_diagrams.drawio):
+прецеденты, ER, классы бэкенда, классы фронтенда, последовательность.
