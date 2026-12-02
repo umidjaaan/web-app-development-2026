@@ -22,6 +22,7 @@
 |---|---|---|
 | [`guest-spa-mock`](https://github.com/umidjaaan/amphora-frontend/tree/guest-spa-mock) | ЛР5 | лента и плитка для гостя, React-Bootstrap, mock-данные |
 | [`redux-auth-codegen`](https://github.com/umidjaaan/amphora-frontend/tree/redux-auth-codegen) | ЛР6 | Redux Toolkit, thunk, кодогенерация API (axios), вход/выход, добавление и публикация, лайки |
+| [`pwa-pages-https`](https://github.com/umidjaaan/amphora-frontend/tree/pwa-pages-https) | ЛР7 | адаптивность, PWA, GitHub Pages (mock): <https://umidjaaan.github.io/amphora-frontend/>, HTTPS и доступ с телефона по IP, deployment-диаграмма |
 
 ## Диаграммы (`docs/`, ветка `jwt-auth-swagger`)
 
